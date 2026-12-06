@@ -1,0 +1,6 @@
+{
+  "name": "DayRules",
+  "description": "Daily schedule, 24-hour timeline, Do's and Don'ts rules, alarms, check-in tracking, stats, templates, and smart AI planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
